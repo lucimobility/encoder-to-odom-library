@@ -2,7 +2,7 @@
  * @file odometry.cpp
  * @brief File to implement all odom math and encoder convertions
  *
- * @copyright Copyright 2025 LUCI Mobility, Inc
+ * @copyright Copyright 2026 LUCI Mobility, Inc
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
