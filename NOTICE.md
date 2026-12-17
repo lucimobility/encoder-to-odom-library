@@ -1,7 +1,7 @@
 # NOTICE
 
 encoder-to-odom-library
-Copyright 2025 LUCI Mobility, Inc.
+Copyright 2026 LUCI Mobility, Inc.
 
 This product is licensed under the Apache License, Version 2.0 (see `LICENSE`).
 
